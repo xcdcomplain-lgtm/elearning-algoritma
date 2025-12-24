@@ -1,0 +1,150 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 6px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  margin-top: 40px;
+  border-bottom: 3px solid #0b5ed7;
+  padding-bottom: 5px;
+}
+
+#progressBox {
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+progress {
+  width: 300px;
+  height: 18px;
+}
+
+/* ===== ACCORDION ===== */
+.accordion .materi {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.materi-header {
+  background: #eef2f7;
+  padding: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.materi-header:hover {
+  background: #e2e8f0;
+}
+
+.materi-header.locked {
+  background: #f1f1f1;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.materi-content {
+  display: none;
+  padding: 15px;
+  background: #fafafa;
+}
+
+.materi-content p {
+  margin-top: 0;
+}
+
+button {
+  padding: 8px 14px;
+  background: #0b5ed7;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #084298;
+}
+
+/* ===== VIDEO & QUIZ ===== */
+.video-box {
+  margin: 20px auto;
+  width: 85%;
+  max-width: 900px;
+  height: 420px;
+  display: block;
+}
+
+
+#player {
+  margin: 20px auto;   /* CENTER */
+  width: 85%;
+  max-width: 900px;
+  height: 420px;
+}
+
+#quizBox {
+  margin-top: 15px;
+  background: #eef3ff;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+#options button {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+}
+
+#feedback {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #f0f0f0;
+}
+.status {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status.tuntas {
+  color: #198754;
+}
+
+.status.locked {
+  color: #999;
+}
+

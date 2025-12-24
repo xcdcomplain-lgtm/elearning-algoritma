@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pembelajaran Algoritma Interaktif</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Pembelajaran Algoritma Interaktif</h1>
+
+  <div id="progressBox">
+    Progress:
+    <progress id="progressBar" value="0" max="15"></progress>
+    <span id="progressText">0 / 15 selesai</span>
+  </div>
+
+<h2 class="section-title">Daftar Materi</h2>
+<div id="materiList" class="accordion"></div>
+
+
+  <div id="player"></div>
+
+  <div id="quizBox" style="display:none;">
+    <p id="questionText"></p>
+    <div id="options"></div>
+    <p id="feedback"></p>
+  </div>
+
+  <h2>Rekap Hasil Belajar</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Materi</th>
+        <th>Total Soal</th>
+        <th>Benar</th>
+        <th>Salah</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody id="rekapTable"></tbody>
+  </table>
+</div>
+
+<!-- YouTube API -->
+<script src="https://www.youtube.com/iframe_api"></script>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
